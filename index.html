@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>02 (Copy)</title>
+<meta name="claude:search" content="Site institucional da JS CELL, assistência técnica de celulares em Venâncio Aires, RS. Apresenta serviços como troca de tela e bateria, diferenciais, como funciona, avaliações, mapa, perguntas frequentes e botões de orçamento pelo WhatsApp. Visual premium em preto e laranja, no estilo de landing page de campanha.">
+<meta name="description" content="Assistência técnica de celulares em Venâncio Aires – RS. Troca de tela, bateria, reparo de placas e mais. Solicite seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="icon.jpg">
+<style>
+:root{color-scheme:dark;--bg:#000;--bg2:#0c0c0c;--card:#121212;--line:#262626;--or:#ff6a00;--or2:#ff9a3c;--tx:#fff;--mu:#b5b5b5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+h1,h2,h3{line-height:1.15;margin:0}
+h2{font-size:clamp(26px,4vw,40px);text-align:center;font-weight:800;letter-spacing:-.5px}
+h2 em{font-style:normal;color:var(--or)}
+.sub{text-align:center;color:var(--mu);max-width:620px;margin:14px auto 46px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--or),var(--or2));color:#000;font-weight:800;border-radius:12px;padding:15px 28px;letter-spacing:.3px;box-shadow:0 8px 30px rgba(255,106,0,.35);transition:.25s;border:0;cursor:pointer;font-size:15px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 38px rgba(255,106,0,.55)}
+.btn.sm{padding:10px 18px;font-size:13px;border-radius:10px}
+.btn.ghost{background:transparent;color:var(--tx);border:1.5px solid var(--or);box-shadow:none}
+.btn.ghost:hover{background:var(--or);color:#000}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(0,0,0,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+img.lg{display:block;height:auto;object-fit:contain}.logo img{width:60px;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;letter-spacing:1px}
+.logo i{font-style:normal;background:var(--or);color:#000;border-radius:8px;padding:2px 9px}
+.logo small{display:block;font-size:8px;letter-spacing:2px;color:var(--mu);font-weight:600;margin-top:-4px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:600}
+nav a:hover{color:var(--or)}
+.burger{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+@media(max-width:900px){.burger{display:block}.nav .btn{display:none}nav ul{position:absolute;top:100%;left:0;right:0;background:#000;flex-direction:column;padding:20px;gap:16px;border-bottom:1px solid var(--line);display:none}nav ul.open{display:flex}}
+/* hero */
+.hero{padding:140px 0 80px;background:radial-gradient(900px 500px at 80% 30%,rgba(255,106,0,.22),transparent 60%),radial-gradient(600px 400px at 0 100%,rgba(255,106,0,.1),transparent 60%)}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--or);color:var(--or2);border-radius:99px;padding:6px 16px;font-size:12px;font-weight:700;letter-spacing:1.5px;margin-bottom:20px}
+.hero h1{font-size:clamp(34px,5.6vw,62px);font-weight:900;letter-spacing:-1px}
+.hero h1 span{color:var(--or)}
+.hero p{color:var(--mu);font-size:18px;margin:20px 0 28px;max-width:540px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px;max-width:540px}
+.chips div{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:600}
+.chips b{color:var(--or);font-size:18px}
+.visual{position:relative;display:flex;justify-content:center}
+.visual svg{width:100%;max-width:420px;filter:drop-shadow(0 30px 60px rgba(255,106,0,.35));animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-14px)}}
+@media(max-width:900px){.hgrid{grid-template-columns:1fr}.visual{order:-1}.visual svg{max-width:280px}.hero{padding-top:110px}}
+/* grids/cards */
+.grid{display:grid;gap:22px}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:980px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.g4,.g3{grid-template-columns:1fr}}
+.card{background:linear-gradient(160deg,var(--card),#080808);border:1px solid var(--line);border-radius:18px;padding:26px;transition:.3s;display:flex;flex-direction:column;gap:10px}
+.card:hover{border-color:var(--or);transform:translateY(-6px);box-shadow:0 16px 40px rgba(255,106,0,.15)}
+.ic{width:54px;height:54px;border-radius:14px;background:rgba(255,106,0,.12);border:1px solid rgba(255,106,0,.4);display:grid;place-items:center;font-size:26px}
+.card h3{font-size:18px}.card p{margin:0 0 6px;color:var(--mu);font-size:14px;flex:1}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.step{text-align:center;padding:10px}
+.step .n{width:64px;height:64px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:20px;color:#000;background:linear-gradient(135deg,var(--or),var(--or2));box-shadow:0 0 0 6px rgba(255,106,0,.15)}
+.step p{margin:0;font-size:14px;color:#ddd}
+@media(max-width:900px){.steps{grid-template-columns:1fr}.step{display:flex;gap:16px;align-items:center;text-align:left}.step .n{margin:0;flex:none}}
+/* reviews */
+.stars{color:var(--or);letter-spacing:3px;font-size:18px}
+.rev q{quotes:none;color:var(--mu);font-size:14px;font-style:italic}
+.rev .who{font-weight:700;font-size:14px}
+.note{text-align:center;color:var(--mu);font-size:13px;margin-top:22px}
+/* map */
+.loc{display:grid;grid-template-columns:1fr;max-width:900px;margin:0 auto}
+@media(max-width:900px){.loc{grid-template-columns:1fr}}
+.mapbox{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);min-height:320px;background:linear-gradient(135deg,#111,#1a1209);display:grid;place-items:center;text-align:center}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.3) invert(.92) hue-rotate(180deg)}
+.mapbox span{color:var(--mu);padding:20px;font-size:14px}
+.mapimg{display:block;margin:30px auto 0;max-width:900px;border-radius:18px;overflow:hidden;border:1px solid var(--line);transition:.3s}.mapimg:hover{border-color:var(--or);box-shadow:0 16px 40px rgba(255,106,0,.15)}.mapimg img{display:block;width:100%;height:auto}
+.addr{font-size:20px;font-weight:800;margin:14px 0 4px}
+/* faq */
+.faq{max-width:800px;margin:0 auto;display:grid;gap:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px;transition:.2s}
+details[open]{border-color:var(--or)}
+summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--or);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 16px;color:var(--mu);font-size:15px}
+/* cta */
+.cta{text-align:center;background:radial-gradient(700px 300px at 50% 0,rgba(255,106,0,.28),transparent 70%),#050505;border-top:1px solid var(--line)}
+.cta h2{margin-bottom:16px}.cta p{color:var(--mu);max-width:560px;margin:0 auto 30px}
+/* footer */
+footer{background:#000;border-top:1px solid var(--line);padding:50px 0 30px;font-size:14px;color:var(--mu)}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
+@media(max-width:800px){.fg{grid-template-columns:1fr}}
+footer h4{color:#fff;margin:0 0 12px}footer li{list-style:none;margin:6px 0}footer ul{padding:0;margin:0}footer a:hover{color:var(--or)}
+.copy{border-top:1px solid var(--line);margin-top:30px;padding-top:20px;text-align:center;font-size:13px}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 26px rgba(37,211,102,.5);animation:pu 2.2s infinite}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab.ig{bottom:calc(92px + env(safe-area-inset-bottom,0px));background:linear-gradient(45deg,#f9ce34,#ee2a7b 55%,#6228d7);box-shadow:0 8px 26px rgba(238,42,123,.45);animation:pu2 2.2s infinite}
+@keyframes pu2{0%{box-shadow:0 0 0 0 rgba(238,42,123,.6)}70%{box-shadow:0 0 0 18px rgba(238,42,123,0)}100%{box-shadow:0 0 0 0 rgba(238,42,123,0)}}
+.fab.ig svg{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round}
+.fab.ig svg circle.d{fill:#fff;stroke:none}
+@keyframes pu{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.visual svg,.fab,.fab.ig{animation:none}html{scroll-behavior:auto}}
+
+/* orcamento */
+.oq{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;max-width:1040px;margin:0 auto;align-items:start}
+@media(max-width:860px){.oq{grid-template-columns:1fr}}
+.oq .box{background:linear-gradient(160deg,var(--card),#080808);border:1px solid var(--line);border-radius:20px;padding:26px}
+.oq .st{display:flex;align-items:center;gap:10px;font-weight:800;margin:0 0 10px}
+.oq .st b{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--or),var(--or2));color:#000;display:grid;place-items:center;font-size:14px;flex:none}
+.oq .st+*{margin-bottom:22px}
+.oq input[type=text],.oq textarea{width:100%;background:#0a0a0a;border:1px solid var(--line);border-radius:12px;color:#fff;padding:14px;font:inherit;font-size:16px;transition:.2s}
+.oq textarea{min-height:96px;resize:vertical}
+.oq input[type=text]:focus,.oq textarea:focus{outline:0;border-color:var(--or);box-shadow:0 0 0 3px rgba(255,106,0,.18)}
+.chs{display:flex;flex-wrap:wrap;gap:10px}
+.ch{position:relative}.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ch span{display:block;padding:10px 14px;border:1px solid var(--line);border-radius:99px;font-size:14px;background:#0a0a0a;transition:.2s}
+.ch:hover span{border-color:var(--or)}
+.ch input:checked+span{background:rgba(255,106,0,.16);border-color:var(--or);color:var(--or2);font-weight:700}
+.ch input:checked+span::before{content:"✓ "}
+.ch input:focus-visible+span{outline:2px solid var(--or2);outline-offset:2px}
+.oqerr{color:#ff8a5c;font-size:14px;min-height:20px;margin:0 0 10px!important}
+.oq .btn{width:100%;text-align:center}
+.pvt{font-weight:800;margin:0 0 4px}.pvs{color:var(--mu);font-size:13px;margin:0 0 14px}
+.pv{white-space:pre-wrap;overflow-wrap:anywhere;background:#0a0a0a;border:1px solid var(--line);border-left:3px solid var(--or);border-radius:14px;padding:16px;font-size:14px;color:#ddd;margin:0;font-family:inherit}
+
+/* scroll anim */
+header,.nav{transition:background .3s,height .3s}
+header.sc{background:rgba(0,0,0,.94);box-shadow:0 6px 24px rgba(0,0,0,.6)}
+header.sc .nav{height:60px}
+.logo img{transition:width .3s,height .3s}
+header.sc .logo img{width:48px;height:48px}
+nav a.on{color:var(--or)}
+.rv-l{transform:translateX(-44px)}.rv-r{transform:translateX(44px)}.rv-z{transform:scale(.92)}
+@media(prefers-reduced-motion:reduce){.rv-l,.rv-r,.rv-z{transform:none}}
+
+/* aviso liberacao */
+.lib{position:fixed;left:12px;right:92px;max-width:520px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;display:flex;align-items:center;gap:12px;background:#fff;color:#000;border-radius:16px;padding:14px 16px;box-shadow:0 12px 40px rgba(0,0,0,.6),0 0 0 2px var(--or);opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .45s,transform .45s,visibility .45s}
+.lib.show{opacity:1;visibility:visible;transform:none}
+.lib i{font-style:normal;font-size:26px;flex:none}
+.lib span{font-size:13px;line-height:1.4;font-weight:600}
+.lib b{display:block;font-size:14px;font-weight:900;text-transform:uppercase;letter-spacing:.3px}
+.lib .lb{display:block;margin-top:6px;text-decoration:none;color:#000;background:linear-gradient(135deg,var(--or),var(--or2));border-radius:8px;padding:8px 12px;font-weight:800;font-size:12px;text-align:center}
+.lib .lb2{background:#000;color:#fff}
+@media(min-width:900px){.lib{left:20px}}
+
+/* letras animadas */
+.wd{display:inline-block;white-space:nowrap}
+.lt{display:inline-block;opacity:0;transform:translateY(.55em) scale(.9);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
+.on .lt{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a href="#inicio" class="logo" aria-label="JS CELL"><img class="lg" src="logo.jpg" alt="JS CELL – Celulares e Assistência Técnica" width="60" height="60"></a>
+<nav><ul id="menu"><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#localizacao">Localização</a></li></ul></nav>
+<a class="btn sm wa" href="https://wa.me/5551980361566">SOLICITAR ORÇAMENTO</a>
+<button class="burger" id="bg" aria-label="Abrir menu">☰</button>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="wrap hgrid">
+<div>
+<span class="tag">ASSISTÊNCIA TÉCNICA EM VENÂNCIO AIRES – RS</span>
+<h1>SEU CELULAR COM PROBLEMAS? <span>A GENTE RESOLVE!</span></h1>
+<p>Assistência técnica especializada em celulares. Qualidade, agilidade e confiança para deixar seu aparelho funcionando novamente.</p>
+<a class="btn wa" href="https://wa.me/5551980361566">FAÇA SEU ORÇAMENTO PELO WHATSAPP</a>
+<div class="chips"><div><b>✓</b>Diagnóstico especializado</div><div><b>✓</b>Troca de telas e baterias</div><div><b>✓</b>Reparos em geral</div><div><b>✓</b>Atendimento rápido</div></div>
+</div>
+<div class="visual">
+<svg viewBox="0 0 360 440" role="img" aria-label="Smartphone e ferramentas de assistência técnica">
+<defs><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a3c"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs>
+<rect x="95" y="20" width="170" height="350" rx="30" fill="#0d0d0d" stroke="#ff6a00" stroke-width="3"/>
+<rect x="106" y="40" width="148" height="310" rx="18" fill="#160c04"/>
+<rect x="153" y="28" width="54" height="8" rx="4" fill="#222"/>
+<circle cx="180" cy="150" r="38" fill="none" stroke="url(#s)" stroke-width="6"/>
+<path d="M164 150l12 12 22-26" fill="none" stroke="url(#s)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="128" y="215" width="104" height="10" rx="5" fill="#ff6a00" opacity=".9"/><rect x="140" y="238" width="80" height="8" rx="4" fill="#333"/><rect x="148" y="258" width="64" height="8" rx="4" fill="#333"/>
+<rect x="136" y="300" width="88" height="28" rx="14" fill="url(#s)"/>
+<g transform="rotate(35 300 300)"><rect x="292" y="190" width="16" height="140" rx="6" fill="#2a2a2a" stroke="#ff6a00" stroke-width="2"/><rect x="292" y="330" width="16" height="40" rx="4" fill="url(#s)"/></g>
+<g transform="rotate(-30 60 310)"><circle cx="60" cy="250" r="24" fill="none" stroke="#ff6a00" stroke-width="8"/><rect x="54" y="270" width="12" height="110" rx="5" fill="#2a2a2a" stroke="#ff6a00" stroke-width="2"/></g>
+<circle cx="300" cy="80" r="6" fill="#ff6a00"/><circle cx="50" cy="120" r="4" fill="#ff9a3c"/>
+</svg>
+</div></div></section>
+
+<section id="servicos" class="alt"><div class="wrap">
+<h2 class="rv">NOSSOS <em>SERVIÇOS</em></h2>
+<p class="sub rv">Soluções completas para o seu smartphone, com diagnóstico claro e orçamento sem compromisso.</p>
+<div class="grid g4" id="svc"></div>
+</div></section>
+
+<section id="diferenciais"><div class="wrap">
+<h2 class="rv">POR QUE ESCOLHER A <em>JS CELL</em>?</h2>
+<p class="sub rv">Cuidado com o seu aparelho do primeiro contato até a entrega.</p>
+<div class="grid g3" id="dif"></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2 class="rv">COMO <em>FUNCIONA</em></h2>
+<p class="sub rv">Simples, rápido e direto pelo WhatsApp.</p>
+<div class="steps">
+<div class="step rv"><div class="n">01</div><p>Entre em contato pelo WhatsApp.</p></div>
+<div class="step rv"><div class="n">02</div><p>Informe o problema do seu aparelho.</p></div>
+<div class="step rv"><div class="n">03</div><p>Receba as orientações e o orçamento.</p></div>
+<div class="step rv"><div class="n">04</div><p>Autorize o serviço.</p></div>
+<div class="step rv"><div class="n">05</div><p>Receba seu aparelho reparado.</p></div>
+</div></div></section>
+
+<section id="orcamento" style="background:radial-gradient(700px 320px at 50% 0,rgba(255,106,0,.16),transparent 70%);border-top:1px solid var(--line)"><div class="wrap">
+<h2 class="rv">SOLICITE SEU <em>ORÇAMENTO</em></h2>
+<p class="sub rv">Preencha em poucos segundos. Você confere a mensagem e confirma o envio direto no WhatsApp, sem cadastro.</p>
+<div class="oq rv">
+<div class="box">
+<p class="st"><b>1</b>Qual é o seu aparelho?</p>
+<input type="text" id="oqD" maxlength="80" placeholder="Ex.: iPhone 13 Pro Max, Samsung A54, Motorola G84" autocomplete="off">
+<p class="st"><b>2</b>Qual problema seu aparelho apresenta?</p>
+<div class="chs" id="oqP" role="group" aria-label="Problemas do aparelho"></div>
+<p class="st"><b>3</b>Descreva o problema (opcional)</p>
+<textarea id="oqT" maxlength="600" placeholder="Conte mais detalhes: quando começou, o que aconteceu, etc."></textarea>
+<p class="oqerr" id="oqE" aria-live="polite"></p>
+<a class="btn" id="oqB" target="_blank" rel="noopener" href="https://wa.me/5551980361566">ENVIAR ORÇAMENTO PELO WHATSAPP</a>
+</div>
+<div class="box">
+<p class="pvt">Prévia da mensagem</p>
+<p class="pvs">É assim que ela vai aparecer no WhatsApp. Você ainda confere e envia por lá.</p>
+<pre class="pv" id="oqV"></pre>
+</div>
+</div></div></section>
+
+<section id="avaliacoes"><div class="wrap">
+<h2 class="rv">AVALIAÇÕES DOS <em>CLIENTES</em></h2>
+<p class="sub rv">A opinião de quem já confiou na JS CELL.</p>
+<div class="grid g3" id="revs"></div>
+
+</div></section>
+
+<section id="localizacao" class="alt"><div class="wrap">
+<h2 class="rv">ONDE <em>ESTAMOS</em></h2>
+<p class="sub rv">Venha até a nossa loja em Venâncio Aires.</p>
+<div class="loc">
+<div class="card rv"><div class="ic">📍</div><strong>JS CELL – CELULARES E ASSISTÊNCIA TÉCNICA</strong>
+<div class="addr">Carlos Wagner, 2050</div><p>Venâncio Aires – RS</p>
+</div>
+
+</div>
+<a class="mapimg rv" target="_blank" rel="noopener" href="https://maps.app.goo.gl/Ta9Mfg2iBSFQYxX88?g_st=ic" aria-label="Abrir a localização da JS CELL no Google Maps"><img alt="Mapa com a localização da JS CELL na Rua Carlos Wagner, Venâncio Aires – RS" loading="lazy" src="mapa.jpg"></a>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2 class="rv">PERGUNTAS <em>FREQUENTES</em></h2>
+<p class="sub rv">Tire suas dúvidas antes de falar com a gente.</p>
+<div class="faq">
+<details><summary>Quanto custa uma manutenção?</summary><p>O valor depende do modelo do aparelho e do tipo de defeito. Envie as informações pelo WhatsApp e receba seu orçamento sem compromisso.</p></details>
+<details><summary>Quanto tempo demora o conserto?</summary><p>O prazo varia conforme o serviço e a disponibilidade das peças. Ao enviar o orçamento, informamos a previsão para o seu caso.</p></details>
+<details><summary>Quais modelos de celulares vocês atendem?</summary><p>Atendemos diversas marcas e modelos. Informe o seu aparelho pelo WhatsApp para confirmarmos o atendimento.</p></details>
+<details><summary>Vocês realizam troca de tela?</summary><p>Sim. Realizamos troca de telas. Chame no WhatsApp com o modelo do seu celular para receber o orçamento.</p></details>
+<details><summary>Fazem troca de bateria?</summary><p>Sim. Realizamos troca de baterias. Informe o modelo e o que está acontecendo com o aparelho para orientarmos você.</p></details>
+<details><summary>Como solicitar um orçamento?</summary><p>É só clicar em qualquer botão de orçamento do site. Você será direcionado ao nosso WhatsApp, (51) 98036-1566, com a mensagem pronta.</p></details>
+</div></div></section>
+
+</main>
+
+<footer><div class="wrap">
+<div class="fg">
+<div><img class="lg" src="logo.jpg" alt="JS CELL – Celulares e Assistência Técnica" width="120" height="120" style="margin-bottom:12px">
+<strong style="color:#fff">JS CELL – CELULARES E ASSISTÊNCIA TÉCNICA</strong><br>Carlos Wagner, 2050<br>Venâncio Aires – RS<br>WhatsApp: <a class="wa" href="https://wa.me/5551980361566">(51) 98036-1566</a></div>
+<div><h4>Navegação</h4><ul><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#localizacao">Localização</a></li><li><a href="#faq">Perguntas frequentes</a></li></ul></div>
+<div><h4>Fale conosco</h4><p style="margin:0 0 14px">Solicite seu orçamento sem compromisso pelo WhatsApp.</p><a class="btn sm wa" href="https://wa.me/5551980361566">SOLICITAR ORÇAMENTO</a></div>
+</div>
+<div class="copy">© <span id="yr">2026</span> JS CELL – Celulares e Assistência Técnica. Todos os direitos reservados.</div>
+</div></footer>
+
+<div class="lib" id="lib" role="alert"><i>⚠️</i><span><b>Aviso importante</b>Este site ainda está em processo de liberação. Caso queira contratar, entre em contato.<a class="lb" id="lb1" target="_blank" rel="noopener" href="https://wa.me/5551980985830">FALAR NO WHATSAPP</a><a class="lb lb2" id="lb2" target="_blank" rel="noopener" href="https://wa.me/5551980985830">SOU O DONO: LIBERAR O SITE</a></span></div>
+<a class="fab ig" target="_blank" rel="noopener" href="https://www.instagram.com/jscell__assistenciava" aria-label="Siga a JS CELL no Instagram"><svg viewBox="0 0 32 32"><rect x="5" y="5" width="22" height="22" rx="6.500"/><circle cx="16" cy="16" r="5.200"/><circle class="d" cx="22.200" cy="9.800" r="1.500"/></svg></a>
+<a class="fab wa" href="https://wa.me/5551980361566" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.600 1.500 6.900 0 12.600-5.600 12.600-12.500S22.900 3 16 3zm0 22.800c-1.800 0-3.500-.5-5-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.500 9.900 10.200 5.300 16 5.300s10.500 4.600 10.500 10.300S21.800 25.800 16 25.800zm5.800-7.600c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.500 8.500 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.500 1.100 2.900 1.200 3.100c.2.200 2.200 3.400 5.300 4.700 2 .8 2.700.9 3.700.8.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg></a>
+
+<script>
+var LOGO="logo.jpg";document.querySelectorAll("img.lg").forEach(function(i){i.src=LOGO});
+var MSG="Olá! Vim pelo site da JS CELL e gostaria de solicitar um orçamento para meu celular.";
+var WA="https://wa.me/5551980361566?text="+encodeURIComponent(MSG);
+function bindWa(){document.querySelectorAll("a.wa,a.waS").forEach(function(a){a.href=WA;a.target="_blank";a.rel="noopener"})}
+var S=[["📱","Troca de telas","Substituição de telas trincadas, com manchas ou sem resposta ao toque."],["🔋","Troca de baterias","Seu celular descarrega rápido ou desliga sozinho? Renove a bateria."],["🔌","Conectores de carga","Reparo de conectores que não carregam ou ficam soltos."],["🧠","Reparo de placas","Diagnóstico e reparo em nível de placa para defeitos complexos."],["⚙️","Problemas de software","Travamentos, lentidão, erros de sistema e atualizações com falha."],["🎧","Áudio e microfone","Som baixo, sem áudio ou microfone que não funciona nas chamadas."],["📷","Reparos em câmeras","Câmeras embaçadas, sem foco ou que não abrem."],["🛠️","Manutenção em geral","Avaliação completa para qualquer outro problema do seu aparelho."]];
+document.getElementById("svc").innerHTML=S.map(function(s){return '<div class="card rv"><div class="ic">'+s[0]+'</div><h3>'+s[1]+'</h3><p>'+s[2]+'</p><a class="btn sm ghost wa" href="#">SOLICITAR ORÇAMENTO</a></div>'}).join("");
+var D=[["⭐","Atendimento de qualidade","Atenção e clareza em cada etapa do atendimento."],["🔍","Diagnóstico especializado","Identificamos a causa real do problema antes de agir."],["⚡","Agilidade nos reparos","Foco em devolver seu aparelho funcionando o quanto antes."],["🤝","Compromisso com o cliente","Transparência e respeito com você e com o seu celular."],["💬","Orçamento sem compromisso","Receba o valor pelo WhatsApp e decida com tranquilidade."],["🏆","Qualidade e eficiência","Reparos feitos com cuidado e atenção aos detalhes."]];
+document.getElementById("dif").innerHTML=D.map(function(s){return '<div class="card rv"><div class="ic">'+s[0]+'</div><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div>'}).join("");
+var R=[["“Mano, acabei de pegar meu celular aqui, ficou top demais! Muito obrigado pelo atendimento e pela agilidade 👏”","Matheus"],["“Fiquei muito satisfeita com o serviço! Fui bem atendida e meu celular ficou novinho. Recomendo! ❤️”","Giovana"],["“Celular ficou ótimo, ótima qualidade de tela, meu filho adorou ❤️”","Amanda"]];
+document.getElementById("revs").innerHTML=R.map(function(r){return '<div class="card rev rv"><div class="stars">★★★★★</div><q>'+r[0]+'</q><div class="who">'+r[1]+'</div></div>'}).join("");
+bindWa();
+(function(){var l=document.getElementById("lib"),W="https://wa.me/5551980985830?text=";document.getElementById("lb1").href=W+encodeURIComponent("Olá! Vi o site da JS CELL e tenho interesse em contratar um site como esse.");document.getElementById("lb2").href=W+encodeURIComponent("Olá! Sou o dono da JS CELL e quero fazer a liberação do site.");
+setTimeout(function(){l.classList.add("show")},10000)})();
+document.getElementById("yr").textContent=new Date().getFullYear();
+var m=document.getElementById("menu");
+document.getElementById("bg").onclick=function(){m.classList.toggle("open")};
+m.addEventListener("click",function(){m.classList.remove("open")});
+(function(){
+function add(sel,c){document.querySelectorAll(sel).forEach(function(e){e.classList.add("rv");if(c)e.classList.add(c)})}
+add(".hgrid>div:first-child","rv-l");add(".visual","rv-r");add(".faq details");add(".fg>div");add(".card.rev","rv-z");add(".step","rv-z");add(".mapimg","rv-z");
+["grid","steps","faq","fg"].forEach(function(c){document.querySelectorAll("."+c).forEach(function(p){[].forEach.call(p.children,function(k,i){if(k.classList.contains("rv"))k.style.transitionDelay=(i%4)*90+"ms"})})});
+var cl=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){var t=x.target;setTimeout(function(){t.style.transitionDelay=""},1400);cl.unobserve(t)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(e){if(e.style.transitionDelay)cl.observe(e)});
+var hd=document.querySelector("header"),links=[].slice.call(document.querySelectorAll("#menu a")),tick=false;
+var secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
+function on(){tick=false;var y=window.pageYOffset,h=document.documentElement.scrollHeight-window.innerHeight;
+hd.classList.toggle("sc",y>40);
+var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<=140)cur=i});
+links.forEach(function(a,i){a.classList.toggle("on",i===cur)})}
+window.addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(on)}},{passive:true});on();
+})();
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+(function(){
+var P=["Troca de tela / Display","Tela trincada ou quebrada","Bateria descarregando rápido","Aparelho não liga","Problema no conector de carga","Não carrega","Problema no áudio / Alto-falante","Problema no microfone","Câmera com defeito","Problema no botão power","Aparelho molhou","Problema de software","Face ID / Biometria","Outro problema"];
+var box=document.getElementById("oqP"),dev=document.getElementById("oqD"),tx=document.getElementById("oqT"),er=document.getElementById("oqE"),bt=document.getElementById("oqB"),pv=document.getElementById("oqV");
+box.innerHTML=P.map(function(p){return '<label class="ch"><input type="checkbox" value="'+p+'"><span>'+p+'</span></label>'}).join("");
+function sel(){return [].map.call(box.querySelectorAll("input:checked"),function(x){return x.value})}
+function build(){var a=dev.value.trim(),s=sel(),t=tx.value.trim();
+var m="Olá! Gostaria de solicitar um orçamento na JS CELL.\n\n📱 Aparelho: "+(a||"(informe seu aparelho)")+"\n\n";
+if(s.length)m+="🔧 Problemas apresentados:\n"+s.map(function(x){return "• "+x}).join("\n")+"\n\n";
+if(t)m+="📝 Descrição adicional:\n"+t+"\n\n";
+return m+"Aguardo retorno! Obrigado."}
+function up(){pv.textContent=build();er.textContent=""}
+dev.addEventListener("input",up);tx.addEventListener("input",up);box.addEventListener("change",up);up();
+bt.addEventListener("click",function(e){
+if(!dev.value.trim()){e.preventDefault();er.textContent="Informe a marca e o modelo do seu aparelho.";dev.focus();return}
+if(!sel().length&&!tx.value.trim()){e.preventDefault();er.textContent="Selecione ao menos um problema ou descreva o defeito.";return}
+bt.href="https://wa.me/5551980361566?text="+encodeURIComponent(build())})
+})();
+(function(){
+if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+function split(n,c){[].slice.call(n.childNodes).forEach(function(k){
+if(k.nodeType===3){var f=document.createDocumentFragment();
+k.textContent.split(/(\s+)/).forEach(function(w){
+if(!w)return;
+if(/^\s+$/.test(w)){f.appendChild(document.createTextNode(" "));return}
+var wd=document.createElement("span");wd.className="wd";wd.setAttribute("aria-hidden","true");
+for(var i=0;i<w.length;i++){var s=document.createElement("span");s.className="lt";s.textContent=w.charAt(i);s.style.transitionDelay=(Math.min(c.n++,45)*35)+"ms";wd.appendChild(s)}
+f.appendChild(wd)});
+n.replaceChild(f,k)}else if(k.nodeType===1)split(k,c)})}
+var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");io2.unobserve(x.target)}})},{threshold:.25});
+document.querySelectorAll("h1,section h2").forEach(function(h){h.setAttribute("aria-label",h.textContent.replace(/\s+/g," ").trim());split(h,{n:0});io2.observe(h)});
+})();
+</script>
+</body>
+</html>
